@@ -1,0 +1,4 @@
+SQL stands for Structured Query Language.
+It is used to manage and manipulate relational databases.
+SQL supports operations such as SELECT, INSERT, UPDATE, and DELETE.
+MySQL and PostgreSQL are popular relational database management systems.

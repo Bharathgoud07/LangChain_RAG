@@ -1,0 +1,4 @@
+Python is a high-level, interpreted programming language.
+It supports object-oriented, procedural, and functional programming.
+Python is widely used in web development, automation, data analysis, and AI.
+Python uses indentation to define code blocks.
