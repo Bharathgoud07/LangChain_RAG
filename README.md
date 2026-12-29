@@ -75,7 +75,7 @@ Activate it on Windows:
 ### 3. Install dependencies
 
 ```bash
-python -m pip install langchain langchain-core langchain-google-genai langchain-chroma chromadb python-dotenv
+python -m pip install langchain langchain-core langchain-community langchain-google-genai langchain-chroma langchain-text-splitters chromadb python-dotenv
 ```
 
 ### 4. Configure the API key
